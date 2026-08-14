@@ -1,0 +1,5 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{Resumen}{\es@scroman {ix}}{chapter*.2}%
+\contentsline {chapter}{Abstract}{\es@scroman {x}}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Introducción}{1}{chapter.1}%
+\contentsline {chapter}{Bibliografía}{2}{teorema.1.1}%

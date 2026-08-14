@@ -1,0 +1,77 @@
+\documentclass[11pt,a4paper]{report}
+
+% -- Paquetes
+\usepackage{tesis-epn}
+
+%\usepackage{showlabels}
+    % muestra etiquetas
+\usepackage{enumitem}
+    % personaliza enumeración
+\usepackage{amsmath,amssymb,amsthm}
+    % paquetes matemáticos básicos
+
+
+% -- Comandos extra
+\input{comandos.tex}
+
+% -- Información
+\titulo{Análisis de Predictibilidad de Generadores de Contraseñas de un solo uso mediante análisis de Entropía, Modelos Estadísticos y Aprendizaje Automático}
+\carrera{Ingeniería en Software}
+\autor{JULIÁN ALEKSEI NARVÁEZ VINUEZA}
+\correoautor{\url{julian.narvaez@epn.edu.ec}}
+\director{Phd. Jhonattan Javier Barriga Andrade }
+\correodirector{\url{jhonattan.barr@epn.edu.ec}}
+\fecha{Julio 2024}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+
+\pagenumbering{roman}
+\portadilla
+\declaracion
+\certificacion
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{agradecimiento}
+    A todos.
+\end{agradecimiento}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{dedicatoria}
+    A Georg Ferdinand Ludwig Philipp Cantor,\\
+    pues nadie nos expulsará del paraíso que creó para nosotros.
+\end{dedicatoria}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\tableofcontents
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\include{Capitulos/00Resumen}
+
+\clearpage
+\pagenumbering{arabic}
+\addtolength{\abovedisplayskip}{-1mm}
+\addtolength{\belowdisplayskip}{-1mm}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\include{Capitulos/01Introduccion}
+
+
+
+
+\nocite{*}
+
+% -- estilo por defecto español
+\bibliographystyle{plain-es}
+% -- estilo apalike español (paquete natbib)
+% \bibliographystyle{apalike-es}
+
+\addcontentsline{toc}{chapter}{Bibliografía}
+\bibliography{bibTesis}
+
+\end{document} 
