@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.8.1)  7 AUG 2026 09:39
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.8.1)  14 AUG 2026 11:15
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -446,7 +446,9 @@ LaTeX Info: Redefining \. on input line 11.
 LaTeX Info: Redefining \% on input line 11.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
 (babel)             Reported on input line 11.
- (Capitulos/00Resumen.aux) (Capitulos/01Introduccion.aux))
+ (Capitulos/00Resumen.aux) (Capitulos/01Introduccion.aux)
+(Capitulos/02Metodologia.aux) (Capitulos/03Resultados.aux)
+(Capitulos/04Anexos.aux))
 \openout1 = `0Tesis.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 31.
@@ -554,11 +556,8 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 [1
 
-]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [2{C:/Users/Aleks/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/A
-leks/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}] [3]
+{C:/Users/Aleks/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/Alek
+s/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
 Underfull \hbox (badness 10000) in paragraph at lines 36--36
 
  []
@@ -568,75 +567,131 @@ Underfull \hbox (badness 10000) in paragraph at lines 36--36
 
  []
 
-[4]
+[2]
 Underfull \hbox (badness 10000) in paragraph at lines 37--37
 
  []
 
-[5] [6]
+[3] [4]
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10.95> not available
 (Font)              Font shape `T1/phv/m/sl' tried instead on input line 45.
- [7] (0Tesis.toc
+ [5] (0Tesis.toc
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 )
 \tf@toc=\write4
 \openout4 = `0Tesis.toc'.
 
+ [6
+
+] [7] (0Tesis.lof
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+)
+\tf@lof=\write5
+\openout5 = `0Tesis.lof'.
+
  [8
+
+] (0Tesis.lot
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+)
+\tf@lot=\write6
+\openout6 = `0Tesis.lot'.
+
+ [9
 
 ]
 \openout2 = `Capitulos/00Resumen.aux'.
 
- (Capitulos/00Resumen.tex [9
+
+(Capitulos/00Resumen.tex [10
 
 
-]) [10
+]) [11
 
 ]
 \openout2 = `Capitulos/01Introduccion.aux'.
 
-
-(Capitulos/01Introduccion.tex
+ (Capitulos/01Introduccion.tex
 Cap\'{\i }tulo 1.
-) [1
+)
+Underfull \vbox (badness 4739) has occurred while \output is active []
+
+ [1
 
 
 
 
 
-] (0Tesis.bbl) [2
+]
+[2]
+\openout2 = `Capitulos/02Metodologia.aux'.
 
+ (Capitulos/02Metodologia.tex
+Cap\'{\i }tulo 2.
+) [3
+
+
+
+
+]
+\openout2 = `Capitulos/03Resultados.aux'.
+
+ (Capitulos/03Resultados.tex
+Cap\'{\i }tulo 3.
+
+Overfull \hbox (13.02745pt too wide) in paragraph at lines 1--1
+|[]\T1/phv/b/n/16 RESULTADOS, CON-CLU-SIO-NES Y RE-CO-MEN-DA-CIO-NES| 
+ []
+
+) [4
+
+
+
+
+] (0Tesis.bbl) [5
+
+
+
+]
+\openout2 = `Capitulos/04Anexos.aux'.
+
+ (Capitulos/04Anexos.tex
+Ap\'{e}ndice A.
+) [6
 
 
 ] (0Tesis.aux
 LaTeX Info: Redefining \. on input line 11.
 LaTeX Info: Redefining \% on input line 11.
- (Capitulos/00Resumen.aux)
-(Capitulos/01Introduccion.aux))
+ (Capitulos/00Resumen.aux) (Capitulos/01Introduccion.aux)
+(Capitulos/02Metodologia.aux) (Capitulos/03Resultados.aux)
+(Capitulos/04Anexos.aux))
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `0Tesis.out' has not changed.
-(rerunfilecheck)             Checksum: 62D99F4677C31776C669C7094A1DB9FA;377.
+(rerunfilecheck)             Checksum: B116EE8CDE262A3D76FDD624520917E8;4170.
  ) 
 Here is how much of TeX's memory you used:
- 14380 strings out of 467871
- 229983 string characters out of 5418377
- 645540 words of memory out of 5000000
- 43031 multiletter control sequences out of 15000+600000
- 665306 words of font info for 79 fonts, out of 8000000 for 9000
+ 14502 strings out of 467871
+ 233331 string characters out of 5418377
+ 652876 words of memory out of 5000000
+ 43102 multiletter control sequences out of 15000+600000
+ 668036 words of font info for 81 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 90i,11n,116p,545b,558s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 90i,11n,116p,545b,501s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Aleks\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt
 1095.pk><C:/Users/Aleks/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/
 uhvb8a.pfb><C:/Users/Aleks/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvet
 ic/uhvr8a.pfb><C:/Users/Aleks/AppData/Local/Programs/MiKTeX/fonts/type1/urw/hel
 vetic/uhvro8a.pfb>
-Output written on 0Tesis.pdf (12 pages, 56246 bytes).
+Output written on 0Tesis.pdf (17 pages, 78067 bytes).
 PDF statistics:
- 128 PDF objects out of 1000 (max. 8388607)
- 21 named destinations out of 1000 (max. 500000)
- 33 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 240 PDF objects out of 1000 (max. 8388607)
+ 44 named destinations out of 1000 (max. 500000)
+ 169 words of extra memory for PDF output out of 10000 (max. 10000000)
 
